@@ -1,0 +1,14 @@
+# Java compiled output
+*.class
+
+# CORBA runtime data
+orb.db/
+
+# VS Code local settings
+.vscode/
+
+# Temporary lock files
+.LCK*.java~
+
+# Logs
+*.log
